@@ -1,0 +1,21 @@
+
+Mookie Bettor Admin Guide
+
+1. Logging In:
+   - Use your Base44 admin account to log in at /admin.
+
+2. Posting Picks:
+   - Go to "Add New Pick"
+   - Upload screenshot or write text
+   - Set date and save
+
+3. Viewing Subscribers:
+   - Base44 dashboard > Users
+
+4. Payment Management:
+   - Base44 dashboard > Payments
+
+5. Chat Moderation:
+   - In the site chat area, click "Moderate" to ban or mute users.
+
+Enjoy!
